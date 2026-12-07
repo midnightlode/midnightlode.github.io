@@ -27,7 +27,7 @@ Never write a game's description, numbers or privacy facts from memory: take the
 | --- | --- | --- | --- | --- |
 | Tap Miner | `tap-miner/` | `C:\Users\abdul.rehman\Tap Minner` | https://play.google.com/store/apps/details?id=com.midnightlode.tapminner | Live |
 | World Racing Tournament | `world-racing-tournament/` | `C:\Users\abdul.rehman\WorldRacingTournament` | https://play.google.com/store/apps/details?id=com.midnightlode.worldracingtournament | Live |
-| Sikandar: World Conquest (was Sikander: The Conqueror) | `sikander-the-conqueror/` (old spelling kept so the policy address stays) | `C:\Users\abdul.rehman\SikanderTheConqueror` | none yet (package `com.midnightlode.sikandar`) | Coming soon |
+| Sikandar: World Conquest (was Sikander: The Conqueror) | `sikander-the-conqueror/` (old spelling kept so the policy address stays) | `C:\Users\abdul.rehman\SikanderTheConqueror` | https://play.google.com/store/apps/details?id=com.midnightlode.sikandar | Live |
 
 **Tap Miner**
 - **Privacy policy:** its project's `docs/privacy.html` is the source. `tap-miner/privacy.html` is that text **word for word**, in this site's look; only the page around it differs. When the project's policy changes, copy the new text here. Its name is spelt "Tap Minner" in the policy, as in the project; the store title is "Tap Miner". Change both copies together or neither.
@@ -50,7 +50,7 @@ Never write a game's description, numbers or privacy facts from memory: take the
 - **Privacy policy:** since 2026-11-25 (the owner's word) `sikander-the-conqueror/privacy.html` is the project's `Store/privacy_policy.html` **word for word** (also the in-game text, `GameUi.PrivacyText`), in this site's look; only the page around it differs (the Contact block also names Midnight Lode). Dated "Last updated 23 November 2026". It covers Unity Ads with the consent card (Settings > Ad privacy), Google Play purchases (order number, purchase token), Google Play Games cloud save (stubbed in the game until its plugin is imported), the time check to a Google server, and a "Delete your data" section with the `#delete` anchor the Play Console's Data safety answer points to. Both copies spell the studio "Midnight Lode" (the project's said "Midnightlode" until 2026-11-25). When the project's policy changes, copy the new text here.
 - **Page text and numbers:** that project's `CLAUDE.md` (1,500 states, 190 countries, 8 campaigns and 118 chapters: Philip 10, Sikander 50, Seleucus 18, and Antiochus, Mithridates, Cleopatra, Ptolemy and Antigonus 8 each; its own "78 chapters" and "Three campaigns" lines are older). Its `Store/listing.md` and some `Store/screenshots` are older (10 chapters, "Test store" on the store screen), so use them with care.
 - **Pictures:** `Store/icon_512.png` (since 2026-11-01 a painted Sikander, not the globe and crown), `Store/feature_1024x500.png` (a globe, no title), and screenshots from its `Shots/` folder (2026-11-01: `back_menu`, `lato_hud`, `back_campaign`, `back_briefing`; portrait, shown with `gallery portrait`; `Store/screenshots/` is older).
-- **When it launches:** swap "Coming soon" for "On Google Play" on the home card and a Google Play button on its page (as World Racing Tournament's), and remove "not released yet" from its page (the policy no longer says it).
+- **Released** 7 December 2026 (Google Play's "Released on"). Launched on the site 2026-12-07: "On Google Play" and the date on the home card, Google Play buttons and the date on its page (as World Racing Tournament's).
 
 ## Adding a new game
 
